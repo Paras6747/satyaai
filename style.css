@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-direction: column;
+}
+#logo{
+    width: 20vw;
+}
+h1{
+    color: white;
+    font-family: protest guerrilla, sans-serif;
+}
+#name{
+    color: rgb(202, 86, 86);
+    font-size: 45px;
+}
+#va{
+    color: rgb(13, 217, 214);
+    font-size: 40px;
+}
+#voice{
+    width: 150px;
+    display: none;
+}
+#btn{
+    width: 50%;
+    background: linear-gradient(to right,red,blue);
+    padding:  10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 15px;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 2px 2px 10px rgb(21, 145, 207),2px 2px 10px rgb(201, 41, 116);
+    border: none;
+    transition:all 0.5s;
+    cursor: pointer;
+}
+#btn:hover{
+    box-shadow: 2px 2px 20px rgb(21, 145, 207),2px 2px 20px rgb(201, 41, 116);
+    letter-spacing: 5px;
+}
+
+/* Media queries for phones */
+@media screen and (max-width: 768px) {
+    body {
+        padding: 20px;
+        gap: 20px;
+    }
+    
+    #logo {
+        width: 50vw;
+        max-width: 250px;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+        text-align: center;
+        padding: 0 10px;
+    }
+    
+    #name {
+        font-size: 32px;
+    }
+    
+    #va {
+        font-size: 28px;
+    }
+    
+    #btn {
+        width: 90%;
+        padding: 12px;
+        font-size: 16px;
+    }
+    
+    #btn:hover {
+        letter-spacing: 3px;
+    }
+}
+
+/* For smaller phones */
+@media screen and (max-width: 480px) {
+    body {
+        gap: 15px;
+    }
+    
+    #logo {
+        width: 60vw;
+    }
+    
+    h1 {
+        font-size: 1.3rem;
+    }
+    
+    #name {
+        font-size: 28px;
+    }
+    
+    #va {
+        font-size: 24px;
+    }
+    
+    #btn {
+        width: 95%;
+        padding: 10px;
+        font-size: 15px;
+    }
+}
+
+/* For very small phones */
+@media screen and (max-width: 320px) {
+    h1 {
+        font-size: 1.1rem;
+    }
+    
+    #name {
+        font-size: 24px;
+    }
+    
+    #va {
+        font-size: 20px;
+    }
+    
+    #btn {
+        font-size: 14px;
+    }
+}
+
+/* For landscape orientation on phones */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+    body {
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+    
+    #logo {
+        width: 30vw;
+    }
+    
+    #btn {
+        width: 70%;
+    }
+}
